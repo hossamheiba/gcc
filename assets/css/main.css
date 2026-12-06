@@ -839,7 +839,7 @@ html:not(.js) .shutter { display: none; }
 .hero-3d .hero__lead strong { color: var(--text-d); }
 .hero-3d .hero__badges { color: rgba(10, 18, 32, .6); border-top-color: var(--line-d); }
 .hero-3d .hero .btn--light { --bg: var(--text-d); color: #fff; }
-.hero-3d .hero .btn--ghost { border-color: rgba(10, 18, 32, .28); color: var(--text-d); }
+.hero-3d .hero .btn--ghost { --bg: rgba(235, 232, 226, .86); border-color: rgba(10, 18, 32, .28); color: var(--text-d); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }   /* the drawing's lines never cross its label */
 .hero-3d .hero .btn--ghost::before { background: rgba(10, 18, 32, .06); }
 .hero-3d .scrollcue i { background: rgba(10, 18, 32, .18); }
 /* the header over it: dark type, the blue logo; a light glass bar once it turns solid */
