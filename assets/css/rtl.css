@@ -1,0 +1,125 @@
+/* =============================================================================
+   GCC — Gulf Construction Co. · Arabic (right to left)
+   main.css is written for English. With <html lang="ar" dir="rtl"> flex and grid layouts flip by
+   themselves; this file mirrors what is positioned by hand, and sets Arabic typography.
+   ============================================================================= */
+
+/* ---------- Arabic typography: joined letters need no tracking, more room between lines ---------- */
+html[lang="ar"] body, html[lang="ar"] body * { letter-spacing: 0 !important; }
+html[lang="ar"] body { line-height: 1.75; }
+/* small labels: Arabic at 10px is too small to read, so the tiny captions grow a step (low specificity on purpose) */
+html[lang="ar"] :where(.eyebrow, .shutter__foot, .hero__badges, .phase__no, .phase__tags li, .hud__title, .hud__row, .gantt__head, .reel__mode, .hero-switch__k,
+  .svc__tags, .scan__tag, .who__card figcaption, .hq__cap .mono, .vm__k, .vm__sign .mono, .cblock__l, .checklist li, .scan__pct, .sig__strip figcaption,
+  .work__k, .work__card li, .work__end .mono, .work__hud, .work__hint, .journey__list li span, .floor__name, .sites__st, .sites__loc, .map__coord,
+  .mosaic figcaption, .sheet__sign, .brick--red, .brick--blue, .convoy__track figcaption, .ticker__track, .iso__note, .ftr__nav, .ftr__social, .ftr__bottom, .menu__foot, .hdr__clock) { font-size: 12.5px; }
+html[lang="ar"].hero-3d .grow { font-size: 11.5px; }
+html[lang="ar"].hero-3d .phase__no { font-size: 12.5px; }
+html[lang="ar"] :is(.title, .hero__title, .who__title, .cta__title, .phase__title, .hq__line, .vm__big, .menu__nav a) { line-height: 1.32; }
+html[lang="ar"] :is(h3, .work__card h3, .svc__item h3, .sites h3, .sig__lead) { line-height: 1.45; }
+html[lang="ar"] :is(.lead, .hero__lead, .phase__text, .who__body, .vm__text, .work__card p, .svc__item p, .commit li, .sheet__rows li) { line-height: 1.85; }
+html[lang="ar"] .hero__line { padding-bottom: .06em; }
+html[lang="ar"] .eyebrow { gap: 10px; }
+
+/* numbers, phone numbers and the elevator read left to right inside Arabic text */
+[dir="rtl"] a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+[dir="rtl"] .elev__digits, [dir="rtl"] .reel__file, [dir="rtl"] .rail__read b { direction: ltr; unicode-bidi: isolate; }
+
+/* things that are a picture, not text, keep their geometry */
+[dir="rtl"] .map { direction: ltr; }
+[dir="rtl"] .map__coord { direction: rtl; left: auto; right: 0; }
+
+/* rows that scroll sideways are laid out left to right; their words stay Arabic */
+[dir="rtl"] .tape__track, [dir="rtl"] .ticker__track, [dir="rtl"] .convoy__track { direction: ltr; }
+[dir="rtl"] .tape__track span, [dir="rtl"] .ticker__track span, [dir="rtl"] .convoy__track figcaption { direction: rtl; }
+
+/* ---------- loader & header ---------- */
+[dir="rtl"] .shutter__bar i { transform-origin: right; }
+[dir="rtl"] .hdr__nav a::after { transform-origin: left; }
+[dir="rtl"] .hdr__nav a:hover::after, [dir="rtl"] .hdr__nav a.is-on::after { transform-origin: right; }
+
+/* ---------- the level rail moves to the left edge ---------- */
+[dir="rtl"] .rail { right: auto; left: 18px; }
+[dir="rtl"] .rail__ruler { background-position: left, left; }
+[dir="rtl"] .rail__mark { right: auto; left: 0; }
+[dir="rtl"] .rail__read { right: auto; left: 30px; text-align: left; }
+
+/* ---------- hero ---------- */
+[dir="rtl"] .build__shade { background:
+  linear-gradient(270deg, rgba(4, 11, 23, .9) 0%, rgba(4, 11, 23, .62) 26%, rgba(4, 11, 23, 0) 52%),
+  linear-gradient(0deg, rgba(4, 11, 23, .78) 0%, rgba(4, 11, 23, 0) 34%),
+  linear-gradient(180deg, rgba(4, 11, 23, .55) 0%, rgba(4, 11, 23, 0) 18%); }
+[dir="rtl"].hero-reel .build__shade { background:
+  linear-gradient(270deg, rgba(4, 11, 23, .92) 0%, rgba(4, 11, 23, .66) 28%, rgba(4, 11, 23, .08) 58%),
+  linear-gradient(0deg, rgba(4, 11, 23, .8) 0%, rgba(4, 11, 23, 0) 36%),
+  linear-gradient(180deg, rgba(4, 11, 23, .6) 0%, rgba(4, 11, 23, 0) 20%); }
+[dir="rtl"].hero-3d .build__shade { background:
+  linear-gradient(270deg, rgba(235, 232, 226, .94) 0%, rgba(235, 232, 226, .66) 25%, rgba(235, 232, 226, 0) 50%),
+  linear-gradient(0deg, rgba(235, 232, 226, .9) 0%, rgba(235, 232, 226, 0) 20%); }
+[dir="rtl"] .scrollcue { right: auto; left: calc(var(--pad) + 30px); }
+[dir="rtl"] .phases { left: auto; right: var(--pad); }
+[dir="rtl"] .phase__photo::after { content: 'في الموقع'; left: auto; right: 8px; }
+[dir="rtl"] .hud { right: auto; left: calc(var(--pad) + 40px); }
+[dir="rtl"] .gantt { right: auto; left: calc(var(--pad) + 40px); }
+[dir="rtl"]:not(.hero-3d) .gantt__rows { direction: ltr; }
+[dir="rtl"]:not(.hero-3d) .grow span { direction: rtl; text-align: right; }
+[dir="rtl"].hero-3d .gantt { left: var(--pad); right: auto; }
+[dir="rtl"].hero-3d .grow__fill { transform-origin: right; }
+[dir="rtl"] .reel__mode.is-live::before { margin-right: 0; margin-left: 8px; }
+[dir="rtl"] .hero-switch { left: auto; right: var(--pad); }
+
+/* ---------- 01 · capabilities ---------- */
+[dir="rtl"] .svc__bar i { transform-origin: right; }
+[dir="rtl"] .svc__tags { text-align: left; }
+[dir="rtl"] .svc__item::before { transform-origin: right; }
+[dir="rtl"] .svc__item:hover h3 { transform: translateX(-8px); }
+
+/* ---------- 02 · about ---------- */
+[dir="rtl"] .who__steps b { transform-origin: right; }
+[dir="rtl"] .vm__card--dark::after { right: auto; left: -18%; }
+
+/* ---------- 03 · numbers: the crane is drawn mirrored (the blocks are placed by the script) ---------- */
+[dir="rtl"] .crane__head { left: auto; right: var(--pad); }
+[dir="rtl"] .crane__svg { transform: scaleX(-1); }
+
+/* ---------- 04 · signature ---------- */
+[dir="rtl"] .sig__big { right: auto; left: -2vw; }
+[dir="rtl"] .scan__pct { right: auto; left: 14px; }
+
+/* ---------- 05 · projects ---------- */
+[dir="rtl"] .work__prog i { transform-origin: right; }
+[dir="rtl"] .work.is-glide .work__intro { left: auto; right: var(--pad); }
+[dir="rtl"] .work.is-glide .work__track { padding: 0 calc(var(--pad) + min(30vw, 480px) + clamp(48px, 7vw, 130px)) 0 var(--pad); }
+[dir="rtl"] .work.is-glide .work__hud { left: calc(var(--pad) + 40px); right: var(--pad); }
+[dir="rtl"] .work.is-glide .work__hint i::after { animation-name: hint-rtl; }
+@keyframes hint-rtl { 0% { transform: translateX(100%); } 60%, 100% { transform: translateX(-100%); } }
+[dir="rtl"] .work__end:hover .work__arrow { translate: -6px 0; }
+
+/* ---------- 06 · journey: the years sit between the tower and the text ---------- */
+[dir="rtl"] .journey__list li span { text-align: left; }
+[dir="rtl"] .floor__yr { right: auto; left: calc(100% + 18px); direction: ltr; }
+[dir="rtl"] .floor__yr::after { display: none; }
+[dir="rtl"] .floor__yr::before { content: ''; display: inline-block; width: 12px; height: 1px; background: currentColor; margin-right: 8px; vertical-align: middle; }
+[dir="rtl"] .floor__name { left: auto; right: 14px; }
+
+/* ---------- 07 · live sites ---------- */
+[dir="rtl"] .sites li:hover, [dir="rtl"] .sites li.is-on { background: linear-gradient(270deg, rgba(222, 4, 3, .14), transparent 70%); padding-left: 0; padding-right: 12px; }
+[dir="rtl"] .sites__loc { text-align: left; }
+
+/* ---------- 08 · HSE & quality ---------- */
+[dir="rtl"] .mosaic figcaption { left: auto; right: 10px; }
+[dir="rtl"] .commit li { padding: 16px 34px 16px 0; }
+[dir="rtl"] .commit li::before { left: auto; right: 0; }
+[dir="rtl"] .stamp { right: auto; left: 26px; }
+
+/* ---------- 10 · clients, 11 · contact, footer ---------- */
+[dir="rtl"] .vendor { text-align: left; }
+[dir="rtl"] .cta__btn:hover i { transform: translateX(-8px) rotate(45deg); }
+[dir="rtl"] .lightbox__close { right: auto; left: -14px; }
+
+@media (max-width: 899px) {
+  [dir="rtl"] .reel__mode { right: auto; left: 8px; }
+  [dir="rtl"] .vendor { text-align: right; }
+  [dir="rtl"] .sites__loc { text-align: right; }
+  [dir="rtl"].hero-3d .gantt { left: var(--pad); right: var(--pad); }
+  [dir="rtl"] .gantt { left: var(--pad); right: var(--pad); }
+}

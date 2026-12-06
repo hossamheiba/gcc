@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GCC — Gulf Construction Co. | Building Saudi Arabia's Industrial Future</title>
+  <meta name="description" content="Gulf Construction Company (GCC) — A-Grade industrial construction, infrastructure and EPC contractor in Jubail, Saudi Arabia, since 2001. 100+ projects, 550+ skilled workforce, ISO 9001 · 14001 · 45001.">
+  <meta name="theme-color" content="#050B16">
+  <meta property="og:title" content="GCC — Gulf Construction Co.">
+  <meta property="og:description" content="Building Saudi Arabia's industrial future — from groundwork up. Since 2001, Jubail.">
+  <meta property="og:image" content="assets/img/snam.webp">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  <script>
+    // language before first paint: ?lang= wins, then the last choice, else English
+    (function (d) {
+      var q = new URLSearchParams(location.search).get('lang'), s = null;
+      try { s = localStorage.getItem('gcc-lang'); } catch (e) {}
+      var l = q === 'ar' || q === 'en' ? q : s === 'ar' ? 'ar' : 'en';
+      try { localStorage.setItem('gcc-lang', l); } catch (e) {}
+      d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr'; d.classList.add('js');
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+
+<!-- ═══════════ LOADER · the site's roller shutter ═══════════ -->
+<div class="shutter" id="shutter" aria-hidden="true">
+  <div class="shutter__inner">
+    <img class="shutter__logo" src="assets/img/logo-dark.png" alt="">
+    <div class="shutter__meta mono"><span data-i18n="shutter.1">SITE OPENING</span><span><b id="loadCount">000</b>%</span></div>
+    <div class="shutter__bar"><i id="loadBar"></i></div>
+    <div class="shutter__foot mono"><span data-i18n="shutter.2">EST. 2001</span><span data-i18n="shutter.3">JUBAIL · KSA</span><span data-i18n="shutter.4">A-GRADE CONTRACTOR</span></div>
+  </div>
+  <div class="shutter__rail"><span></span></div>
+</div>
+
+<!-- ═══════════ CURSOR · the surveyor's crosshair ═══════════ -->
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="hdr" id="hdr">
+  <a data-i18n-attr="aria-label=hdr.1.arialabel" href="#top" class="hdr__logo" aria-label="Gulf Construction Co. — home">
+    <img data-i18n-attr="alt=hdr.2.alt" src="assets/img/logo-dark.png" alt="GCC — Gulf Construction Co.">
+    <img class="hdr__logo-ink" src="assets/img/logo-ink.png" alt="" aria-hidden="true">
+  </a>
+  <nav data-i18n-attr="aria-label=hdr.3.arialabel" class="hdr__nav" aria-label="Primary">
+    <a data-i18n="hdr.4" href="#services">Services</a>
+    <a data-i18n="hdr.5" href="#about">About</a>
+    <a data-i18n="hdr.6" href="#projects">Projects</a>
+    <a data-i18n="hdr.7" href="#journey">Journey</a>
+    <a data-i18n="hdr.8" href="#hse">HSE</a>
+    <a data-i18n="hdr.9" href="#clients">Clients</a>
+  </nav>
+  <div class="hdr__right">
+    <a class="hdr__lang" href="?lang=ar" lang="ar" hreflang="ar" data-lang-switch>العربية</a>
+    <span data-i18n="hdr.10" class="hdr__clock mono"><i class="pulse"></i>JUBAIL <b id="clock">--:--</b></span>
+    <a href="#contact" class="btn btn--red magnetic"><span data-i18n="hdr.11">Start a project</span></a>
+    <button data-i18n-attr="aria-label=hdr.12.arialabel" class="hdr__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav data-i18n-attr="aria-label=menu.1.arialabel" class="menu__nav" aria-label="Menu">
+    <a data-i18n="menu.2" href="#services"><span class="mono">01</span>Services</a>
+    <a data-i18n="menu.3" href="#about"><span class="mono">02</span>About</a>
+    <a data-i18n="menu.4" href="#numbers"><span class="mono">03</span>Numbers</a>
+    <a data-i18n="menu.5" href="#signature"><span class="mono">04</span>SNAM</a>
+    <a data-i18n="menu.6" href="#projects"><span class="mono">05</span>Projects</a>
+    <a data-i18n="menu.7" href="#journey"><span class="mono">06</span>Journey</a>
+    <a data-i18n="menu.8" href="#live"><span class="mono">07</span>Live sites</a>
+    <a data-i18n="menu.9" href="#hse"><span class="mono">08</span>HSE &amp; Quality</a>
+    <a data-i18n="menu.10" href="#clients"><span class="mono">09</span>Clients</a>
+    <a data-i18n="menu.11" href="#contact"><span class="mono">10</span>Contact</a>
+  </nav>
+  <div class="menu__foot mono"><a class="menu__lang" href="?lang=ar" lang="ar" hreflang="ar" data-lang-switch>العربية</a><a data-i18n="menu.12" href="mailto:info@gce.com.sa">info@gce.com.sa</a><a href="tel:+966133440496">+966 13 344 0496</a></div>
+</div>
+
+<!-- ═══════════ ELEVATION RAIL · where you are, as a level ═══════════ -->
+<aside class="rail" aria-hidden="true">
+  <div class="rail__ruler"></div>
+  <div class="rail__mark" id="railMark"><span class="rail__read mono"><b data-i18n="page.1" id="railEl">EL +000.0</b><em data-i18n="page.2" id="railName">Groundwork</em></span></div>
+</aside>
+
+<main id="main">
+
+<!-- ═══════════ 00 · HERO + LIVE BUILD (services) ═══════════ -->
+<section data-i18n-attr="data-chapter=top.1.chapter" class="build" id="top" data-chapter="Groundwork">
+  <div class="build__pin">
+    <canvas class="build__canvas" id="bim" aria-hidden="true"></canvas>
+    <div class="build__fallback" aria-hidden="true"></div>
+    <div class="build__shade" aria-hidden="true"></div>
+    <div class="build__labels" id="bimLabels" aria-hidden="true"></div>
+
+    <div class="hero" id="hero">
+      <p data-i18n="top.2" class="eyebrow mono" data-hero><span class="tick"></span>EST. 2001 — JUBAIL INDUSTRIAL CITY, KINGDOM OF SAUDI ARABIA</p>
+      <h1 class="hero__title">
+        <span data-i18n="top.3" class="hero__line">Building Saudi Arabia’s</span>
+        <span data-i18n="top.4" class="hero__line"><em>Industrial</em> Future.</span>
+      </h1>
+      <div class="hero__row">
+        <p data-i18n="top.5" class="hero__lead" data-hero>Industrial construction, infrastructure and EPC solutions — engineered, built and delivered by an A-Grade contractor, <strong>from groundwork up.</strong></p>
+        <div class="hero__ctas" data-hero>
+          <a class="btn btn--light magnetic" href="#projects"><span data-i18n="top.6">Explore projects</span></a>
+          <a class="btn btn--ghost" href="#services"><span data-i18n="top.7">See how we build</span><i class="arr">↓</i></a>
+        </div>
+      </div>
+      <ul class="hero__badges mono" data-hero>
+        <li data-i18n="top.8">A-GRADE CONTRACTOR</li>
+        <li data-i18n="top.9">ISO 9001 · 14001 · 45001</li>
+        <li data-i18n="top.10">APPROVED VENDOR · ARAMCO · SABIC · TASNEE</li>
+      </ul>
+    </div>
+
+    <div class="scrollcue mono" id="scrollcue" aria-hidden="true"><span data-i18n="top.11">SCROLL TO BUILD</span><i></i></div>
+
+    <div class="phases" id="phases" aria-live="polite"></div>
+
+    <div class="hud mono" id="hud" aria-hidden="true">
+      <p class="hud__title"><i class="pulse"></i><span data-i18n="top.12" id="hudTitle">LIVE BUILD SIMULATION</span></p>
+      <div class="hud__row"><span data-i18n="top.13">STATUS</span><b data-i18n="top.14" id="hudStatus">READY</b></div>
+      <div class="hud__row"><span data-i18n="top.15">COMPLETE</span><b id="hudPct">00%</b></div>
+      <div class="hud__row"><span data-i18n="top.16" id="hudCount">ELEMENTS</span><b id="hudEl">000 / 000</b></div>
+      <div class="hud__row"><span data-i18n="top.17">SITE</span><b data-i18n="top.18" id="hudSite">27.01°N · 49.66°E</b></div>
+    </div>
+
+    <div class="gantt" id="gantt" aria-hidden="true">
+      <div class="gantt__head mono"><span data-i18n="top.19" id="ganttLabel">PROGRAMME</span><span data-i18n="top.20" id="ganttWeek">WEEK 00</span></div>
+      <div class="gantt__rows" id="ganttRows"></div>
+    </div>
+
+    <div class="build__done mono" id="buildDone" aria-hidden="true"><span data-i18n="top.21">DELIVERED</span><b data-i18n="top.22">ON TIME · TO SPEC · SAFELY</b></div>
+  </div>
+</section>
+
+<!-- ═══════════ 01 · CAPABILITIES ═══════════ -->
+<section data-i18n-attr="data-chapter=capabilities.1.chapter" class="caps light" id="capabilities" data-chapter="Capabilities">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p data-i18n="capabilities.2" class="eyebrow mono"><span class="idx">(01)</span>THE FULL SCOPE</p>
+        <h2 data-i18n="capabilities.3" class="title">Nine disciplines.<br>One contractor.</h2>
+      </div>
+      <p data-i18n="capabilities.4" class="lead">From the first drawing to the final handover, every discipline sits under one roof — one programme, one team, one point of responsibility.</p>
+    </header>
+    <div class="svc" id="svc">
+      <div class="svc__stage" aria-hidden="true">
+        <div class="svc__media" id="svcMedia">
+          <figure class="svc__img"><img src="assets/img/svc-epc.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/snam.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/jal.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/svc-mep.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/svc-design.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/svc-facade.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/svc-peb.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/aldrees.webp" alt="" loading="lazy" decoding="async"></figure>
+          <figure class="svc__img"><img src="assets/img/extra.webp" alt="" loading="lazy" decoding="async"></figure>
+          <i class="svc__shade"></i>
+          <i class="svc__bar"><i id="svcBar"></i></i>
+          <div class="svc__meta">
+            <span class="svc__count"><span class="svc__roll"><b id="svcNo">01</b></span><small class="mono">/ 09</small></span>
+            <span data-i18n="capabilities.5" class="svc__tags mono" id="svcTags">ENGINEERING · PROCUREMENT · CONSTRUCTION</span>
+          </div>
+        </div>
+      </div>
+      <ol class="svc__list" id="svcList">
+      <li data-i18n-attr="data-tags=capabilities.6.tags" class="svc__item" data-tags="ENGINEERING · PROCUREMENT · CONSTRUCTION">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.7.alt" src="assets/img/svc-epc.webp" alt="Project EPC Solutions" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">01</span>
+        <h3 data-i18n="capabilities.8">Project EPC Solutions</h3>
+        <p data-i18n="capabilities.9">Engineering, procurement and construction under one contract — a single point of responsibility from concept to commissioning.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.10.tags" class="svc__item" data-tags="STEEL · AUTOMOTIVE · PETROCHEMICAL · LOGISTICS">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.11.alt" src="assets/img/snam.webp" alt="Industrial Construction" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">02</span>
+        <h3 data-i18n="capabilities.12">Industrial Construction</h3>
+        <p data-i18n="capabilities.13">Plants, production halls, workshops and warehouses for the steel, automotive, petrochemical and logistics sectors.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.14.tags" class="svc__item" data-tags="COMMERCIAL · RESIDENTIAL · INSTITUTIONAL">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.15.alt" src="assets/img/jal.webp" alt="General Construction" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">03</span>
+        <h3 data-i18n="capabilities.16">General Construction</h3>
+        <p data-i18n="capabilities.17">Commercial, residential and institutional buildings, delivered from the foundations to the final finishes.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.18.tags" class="svc__item" data-tags="MECHANICAL · ELECTRICAL · PLUMBING · FIRE">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.19.alt" src="assets/img/svc-mep.webp" alt="MEP Works" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">04</span>
+        <h3 data-i18n="capabilities.20">MEP Works</h3>
+        <p data-i18n="capabilities.21">Mechanical, electrical, plumbing and fire-protection systems — installed, tested and commissioned.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.22.tags" class="svc__item" data-tags="DESIGN · DRAFTING · SHOP DRAWINGS">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.23.alt" src="assets/img/svc-design.webp" alt="Engineering Design Services" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">05</span>
+        <h3 data-i18n="capabilities.24">Engineering Design Services</h3>
+        <p data-i18n="capabilities.25">Design, drafting and shop drawings, coordinated in one model before work starts on site.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.26.tags" class="svc__item" data-tags="CLADDING · CURTAIN WALL · ALUMINIUM">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.27.alt" src="assets/img/svc-facade.webp" alt="Facade Supply and Installation" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">06</span>
+        <h3 data-i18n="capabilities.28">Facade Supply &amp; Installation</h3>
+        <p data-i18n="capabilities.29">Cladding, curtain walls and aluminium systems, supplied and installed to perform in the Gulf climate.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.30.tags" class="svc__item" data-tags="PRE-ENGINEERED STEEL BUILDINGS">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.31.alt" src="assets/img/svc-peb.webp" alt="PEB Installation" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">07</span>
+        <h3 data-i18n="capabilities.32">PEB Installation</h3>
+        <p data-i18n="capabilities.33">Pre-engineered steel buildings erected quickly and precisely — halls, warehouses and workshops.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.34.tags" class="svc__item" data-tags="STATIONS · CANOPIES · SERVICE COMPLEXES">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.35.alt" src="assets/img/aldrees.webp" alt="Fuel and Service Stations" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">08</span>
+        <h3 data-i18n="capabilities.36">Fuel &amp; Service Stations</h3>
+        <p data-i18n="capabilities.37">Stations, canopies and service complexes, built to operator standards and handed over ready to open.</p>
+      </li>
+      <li data-i18n-attr="data-tags=capabilities.38.tags" class="svc__item" data-tags="STORES · SHOWROOMS · FIT-OUT">
+        <figure class="svc__thumb"><img data-i18n-attr="alt=capabilities.39.alt" src="assets/img/extra.webp" alt="Retail Outlets" loading="lazy" decoding="async"></figure>
+        <span class="svc__no mono">09</span>
+        <h3 data-i18n="capabilities.40">Retail Outlets</h3>
+        <p data-i18n="capabilities.41">Stores and showrooms, from the shell construction through to the final fit-out.</p>
+      </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 02 · ABOUT ═══════════ -->
+<section data-i18n-attr="data-chapter=about.1.chapter" class="about light" id="about" data-chapter="About">
+  <div class="who" id="who">
+    <div class="who__stage wrap">
+      <div class="who__copy">
+        <p data-i18n="about.2" class="eyebrow mono"><span class="idx">(02)</span>WHO WE ARE</p>
+        <h2 class="who__title">
+          <span data-i18n="about.3" class="sr">Since 2001, we’ve built steel plants, automotive lines, petrochemical workshops and logistics hubs for the Kingdom’s industry.</span>
+          <span data-i18n="about.4" class="who__l" aria-hidden="true">Since 2001, we’ve built</span>
+          <span class="who__roll" aria-hidden="true"><span data-i18n="about.5" class="who__w">steel plants</span><span data-i18n="about.6" class="who__w">automotive lines</span><span data-i18n="about.7" class="who__w">petrochemical workshops</span><span data-i18n="about.8" class="who__w">logistics hubs</span></span>
+          <span data-i18n="about.9" class="who__l" aria-hidden="true">for the Kingdom’s industry.</span>
+        </h2>
+        <div class="who__steps" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        <p data-i18n="about.10" class="who__body">Gulf Construction Company is one contractor from groundwork to handover, with one promise: <em>reliable execution, from groundwork up.</em></p>
+      </div>
+      <div class="who__deck" aria-hidden="true">
+        <figure class="who__card"><img src="assets/img/hadeed.webp" alt="" loading="lazy" decoding="async"><figcaption data-i18n="about.11" class="mono"><span>01</span>STEEL · HADEED</figcaption></figure>
+        <figure class="who__card"><img src="assets/img/snam-hall.webp" alt="" loading="lazy" decoding="async"><figcaption data-i18n="about.12" class="mono"><span>02</span>AUTOMOTIVE · SNAM</figcaption></figure>
+        <figure class="who__card"><img src="assets/img/sinopec.webp" alt="" loading="lazy" decoding="async"><figcaption data-i18n="about.13" class="mono"><span>03</span>PETROCHEMICAL · SINOPEC</figcaption></figure>
+        <figure class="who__card"><img src="assets/img/logistics.webp" alt="" loading="lazy" decoding="async"><figcaption data-i18n="about.14" class="mono"><span>04</span>LOGISTICS</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="hq" id="hq">
+    <div class="hq__media"><img data-i18n-attr="alt=about.15.alt" src="assets/img/office.webp" alt="GCC headquarters building in Jubail" loading="lazy" decoding="async"></div>
+    <div class="hq__cap wrap">
+      <p data-i18n="about.16" class="mono">OUR HQ — JUBAIL</p>
+      <p data-i18n="about.17" class="hq__line">A home for innovation, collaboration and engineering excellence.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="vm">
+      <article class="vm__card vm__card--dark">
+        <p data-i18n="about.18" class="vm__k mono"><span>01</span>VISION</p>
+        <p data-i18n="about.19" class="vm__big">To shape the Gulf’s future through excellence in engineering and construction.</p>
+      </article>
+      <article class="vm__card">
+        <p data-i18n="about.20" class="vm__k mono"><span>02</span>MISSION</p>
+        <p data-i18n="about.21" class="vm__text">To deliver high-quality construction services through professional teamwork and efficient processes — dependable solutions, with transparency and accountability at every stage of execution.</p>
+      </article>
+    </div>
+    <div class="vm__sign">
+      <span class="ar" lang="ar" dir="rtl">شركة الإنشاء الخليجي للمقاولات</span>
+      <span data-i18n="about.22" class="mono">GULF CONSTRUCTION CO. — EST. 2001</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 03 · NUMBERS · the tower crane ═══════════ -->
+<section data-i18n-attr="data-chapter=numbers.1.chapter" class="crane dark" id="numbers" data-chapter="Numbers">
+  <div class="crane__pin" id="cranePin">
+    <div class="crane__head">
+      <p data-i18n="numbers.2" class="eyebrow mono"><span class="idx">(03)</span>BY THE NUMBERS</p>
+      <h2 data-i18n="numbers.3" class="title">Twenty-five years,<br>lifted into place.</h2>
+    </div>
+    <svg class="crane__svg" id="craneSvg" aria-hidden="true"></svg>
+    <div class="crane__ground" id="craneGround" aria-hidden="true"></div>
+    <div class="crane__blocks" id="craneBlocks">
+      <div class="cblock"><b class="cblock__n" data-to="25">25</b><span data-i18n="numbers.4" class="cblock__l">Years of construction excellence</span></div>
+      <div class="cblock"><b class="cblock__n" data-to="100" data-suffix="+">100+</b><span data-i18n="numbers.5" class="cblock__l">Projects completed</span></div>
+      <div class="cblock"><b class="cblock__n" data-to="550" data-suffix="+">550+</b><span data-i18n="numbers.6" class="cblock__l">Skilled workforce</span></div>
+      <div class="cblock"><b class="cblock__n" data-to="60" data-suffix="+">60+</b><span data-i18n="numbers.7" class="cblock__l">Units of plant &amp; equipment</span></div>
+      <div class="cblock cblock--red"><b data-i18n="numbers.8" class="cblock__n" data-text="A">A</b><span data-i18n="numbers.9" class="cblock__l">Grade contractor — any scale of project</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 04 · SIGNATURE PROJECT · SNAM ═══════════ -->
+<section data-i18n-attr="data-chapter=signature.1.chapter" class="sig light" id="signature" data-chapter="SNAM">
+  <div class="sig__pin" id="sigPin">
+    <div class="sig__big" aria-hidden="true">3<sup data-i18n="signature.2">rd</sup></div>
+    <div class="sig__copy">
+      <p data-i18n="signature.3" class="eyebrow mono"><span class="idx">(04)</span>SIGNATURE PROJECT</p>
+      <h2 data-i18n="signature.4" class="title">SNAM Automotive Plant.</h2>
+      <p data-i18n="signature.5" class="sig__lead">Construction of Saudi Arabia’s <b>3rd largest automobile manufacturing &amp; assembly plant</b> in Jubail — press, body, paint, component and vehicle assembly lines, delivered end to end.</p>
+      <ul class="checklist mono" id="sigList">
+        <li data-i18n="signature.6">Engineering design</li>
+        <li data-i18n="signature.7">Complete earthworks</li>
+        <li data-i18n="signature.8">Civil &amp; structural works</li>
+        <li data-i18n="signature.9">PEB installation</li>
+        <li data-i18n="signature.10">Complete mechanical &amp; electrical works</li>
+        <li data-i18n="signature.11">Facades — glass &amp; cladding</li>
+        <li data-i18n="signature.12">Service utilities &amp; parking shades</li>
+        <li data-i18n="signature.13">Asphalt, sidewalks &amp; boundary walls</li>
+      </ul>
+    </div>
+    <div class="sig__stage">
+      <figure class="scan scan--big" id="sigScan">
+        <div class="scan__frame">
+          <img data-i18n-attr="alt=signature.14.alt" class="scan__real" src="assets/img/snam.webp" alt="SNAM automobile manufacturing plant, Jubail" loading="lazy">
+          <img class="scan__bp" src="assets/img/snam-blueprint.webp" alt="" aria-hidden="true" loading="lazy">
+          <i class="scan__beam" aria-hidden="true"></i>
+          <span data-i18n="signature.15" class="scan__tag scan__tag--a mono" aria-hidden="true">DESIGN</span>
+          <span data-i18n="signature.16" class="scan__tag scan__tag--b mono" aria-hidden="true">DELIVERED</span>
+          <span data-i18n="signature.17" class="scan__pct mono" aria-hidden="true"><b id="sigPct">0</b>% BUILT</span>
+        </div>
+      </figure>
+      <div class="sig__strip" id="sigStrip">
+        <figure><img data-i18n-attr="alt=signature.18.alt" src="assets/img/snam-footings.webp" alt="SNAM foundations" loading="lazy"><figcaption data-i18n="signature.19" class="mono">01 · FOUNDATIONS</figcaption></figure>
+        <figure><img data-i18n-attr="alt=signature.20.alt" src="assets/img/snam-steel.webp" alt="SNAM steel structure" loading="lazy"><figcaption data-i18n="signature.21" class="mono">02 · STEEL STRUCTURE</figcaption></figure>
+        <figure><img data-i18n-attr="alt=signature.22.alt" src="assets/img/snam-rebar.webp" alt="SNAM slab reinforcement" loading="lazy"><figcaption data-i18n="signature.23" class="mono">03 · SLABS &amp; UTILITIES</figcaption></figure>
+        <figure><img data-i18n-attr="alt=signature.24.alt" src="assets/img/snam-hall.webp" alt="SNAM assembly lines" loading="lazy"><figcaption data-i18n="signature.25" class="mono">04 · ASSEMBLY LINES</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 05 · PROJECTS · a gallery that glides sideways ═══════════ -->
+<section data-i18n-attr="data-chapter=projects.1.chapter" class="work dark" id="projects" data-chapter="Projects">
+  <div class="work__pin" id="workPin">
+    <header class="work__intro">
+      <p data-i18n="projects.2" class="eyebrow mono"><span class="idx">(05)</span>SELECTED PROJECTS</p>
+      <h2 data-i18n="projects.3" class="title">Walk through<br>what we’ve built.</h2>
+      <p data-i18n="projects.4" class="work__lead">Eight landmark builds across steel, research, petrochemicals and industry, delivered for some of the Kingdom’s biggest names.</p>
+      <p data-i18n="projects.5" class="work__hint mono" aria-hidden="true">SCROLL<i></i></p>
+    </header>
+    <div class="work__track" id="workTrack">
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.6.alt" src="assets/img/hadeed.webp" alt="HADEED gantry crane runway" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.7" class="work__k mono"><span>01</span>HADEED · SABIC AFFILIATE</p>
+          <h3 data-i18n="projects.8">Gantry Crane Runway &amp; Site Lighting</h3>
+          <p data-i18n="projects.9">Engineering, procurement and installation of four reinforced-concrete crane runways of ~370 m each, access roads rated for 50-ton axial loads, and full site lighting.</p>
+          <ul class="mono"><li data-i18n="projects.10">JUBAIL INDUSTRIAL CITY</li><li data-i18n="projects.11">STEEL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.12.alt" src="assets/img/sabic-kaust.webp" alt="SABIC Corporate Research and Innovation Center" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.13" class="work__k mono"><span>02</span>SABIC</p>
+          <h3 data-i18n="projects.14">Corporate Research &amp; Innovation Center</h3>
+          <p data-i18n="projects.15">A four-storey research center of ~12,000 m² at KAUST for around 100 engineers and researchers — atrium, laboratories, BMS and landscaping.</p>
+          <ul class="mono"><li data-i18n="projects.16">KAUST · JEDDAH</li><li data-i18n="projects.17">RESEARCH</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.18.alt" src="assets/img/sinopec.webp" alt="SINOPEC pipe fabrication workshop" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.19" class="work__k mono"><span>03</span>SINOPEC</p>
+          <h3 data-i18n="projects.20">BSNEI Pipe Fabrication Workshop</h3>
+          <p data-i18n="projects.21">Workshop infrastructure, foundations, structural steel &amp; PEB, utilities and external works — a complete, fit-for-purpose fabrication facility.</p>
+          <ul class="mono"><li data-i18n="projects.22">SAUDI ARABIA</li><li data-i18n="projects.23">PETROCHEMICAL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.24.alt" src="assets/img/yidelong.webp" alt="AASIA Steel Yidelong manufacturing facility" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.25" class="work__k mono"><span>04</span>AASIA STEEL</p>
+          <h3 data-i18n="projects.26">Yidelong Manufacturing Facility</h3>
+          <p data-i18n="projects.27">A fully integrated steel production plant — PEB halls, machine foundations, MEP, fire protection and administration buildings.</p>
+          <ul class="mono"><li data-i18n="projects.28">JUBAIL</li><li data-i18n="projects.29">STEEL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.30.alt" src="assets/img/amco.webp" alt="AMCO OCTG workshop" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.31" class="work__k mono"><span>05</span>AMCO</p>
+          <h3 data-i18n="projects.32">OCTG Workshop</h3>
+          <p data-i18n="projects.33">A state-of-the-art facility for the manufacturing, inspection and handling of Oil Country Tubular Goods for the oil &amp; gas industry.</p>
+          <ul class="mono"><li data-i18n="projects.34">OIL &amp; GAS</li><li data-i18n="projects.35">INDUSTRIAL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.36.alt" src="assets/img/jal.webp" alt="JAL International headquarters, Jubail" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.37" class="work__k mono"><span>06</span>JAL INTERNATIONAL</p>
+          <h3 data-i18n="projects.38">Headquarters, Jubail</h3>
+          <p data-i18n="projects.39">Corporate headquarters delivered for one of Jubail’s established industrial service groups.</p>
+          <ul class="mono"><li data-i18n="projects.40">JUBAIL</li><li data-i18n="projects.41">COMMERCIAL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.42.alt" src="assets/img/qaryan.webp" alt="Al Qaryan Group facility" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.43" class="work__k mono"><span>07</span>AL QARYAN GROUP</p>
+          <h3 data-i18n="projects.44">Factory &amp; E-Waste Plant</h3>
+          <p data-i18n="projects.45">Industrial facility and administration building for the Al Qaryan Group.</p>
+          <ul class="mono"><li data-i18n="projects.46">EASTERN PROVINCE</li><li data-i18n="projects.47">INDUSTRIAL</li></ul>
+        </div>
+      </article>
+      <article class="work__card">
+        <figure class="work__img"><img data-i18n-attr="alt=projects.48.alt" src="assets/img/aldrees.webp" alt="ALDREES fuel station and service complex" loading="lazy" decoding="async"></figure>
+        <div class="work__body">
+          <p data-i18n="projects.49" class="work__k mono"><span>08</span>ALDREES</p>
+          <h3 data-i18n="projects.50">Fuel Station &amp; Service Complex</h3>
+          <p data-i18n="projects.51">A complete fuel and service station complex — canopy, forecourt, service buildings and site works.</p>
+          <ul class="mono"><li data-i18n="projects.52">AL KHOBAR</li><li data-i18n="projects.53">FUEL &amp; SERVICE</li></ul>
+        </div>
+      </article>
+      <a class="work__end" href="#journey">
+        <span data-i18n="projects.54" class="mono">THE FULL RECORD</span>
+        <b data-i18n="projects.55">Every project,<br>floor by floor.</b>
+        <i class="work__arrow" aria-hidden="true">→</i>
+      </a>
+    </div>
+    <div class="work__hud mono" aria-hidden="true">
+      <span data-i18n="projects.56">PROJECT <b id="workNo">01</b> / 08</span>
+      <div class="work__prog"><i id="workProg"></i></div>
+      <span data-i18n="projects.57" id="workName">HADEED</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 06 · JOURNEY · floor by floor ═══════════ -->
+<section data-i18n-attr="data-chapter=journey.1.chapter" class="journey light" id="journey" data-chapter="Journey">
+  <div class="journey__pin" id="journeyPin">
+    <div class="journey__copy">
+      <p data-i18n="journey.2" class="eyebrow mono"><span class="idx">(06)</span>OUR JOURNEY</p>
+      <h2 data-i18n="journey.3" class="title">Built floor<br>by floor.</h2>
+      <div class="elev" aria-live="polite">
+        <div class="elev__display mono"><span class="elev__arrow">▲</span><span class="elev__digits" id="elevDigits"></span></div>
+        <p data-i18n="journey.4" class="elev__era" id="elevEra">The first foundations</p>
+      </div>
+      <ul class="journey__list" id="journeyList"></ul>
+    </div>
+    <div class="tower" id="tower" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ═══════════ 07 · LIVE SITES ═══════════ -->
+<section data-i18n-attr="data-chapter=live.1.chapter" class="live dark" id="live" data-chapter="Live sites">
+  <div class="wrap live__grid">
+    <div class="live__copy">
+      <p data-i18n="live.2" class="eyebrow mono"><span class="idx">(07)</span>ONGOING PROJECTS</p>
+      <h2 data-i18n="live.3" class="title">On site,<br>right now.</h2>
+      <ol class="sites" id="sites">
+        <li data-pin="0" data-img="assets/img/snam.webp"><span data-i18n="live.4" class="sites__st mono"><i></i>LIVE</span><div><h3 data-i18n="live.5">SNAM</h3><p data-i18n="live.6">Automobile manufacturing &amp; assembly facility</p></div><span data-i18n="live.7" class="sites__loc mono">JUBAIL</span></li>
+        <li data-pin="1"><span data-i18n="live.8" class="sites__st mono"><i></i>LIVE</span><div><h3 data-i18n="live.9">Coperion GmbH</h3><p data-i18n="live.10">Factory &amp; office complex</p></div><span data-i18n="live.11" class="sites__loc mono">JUBAIL</span></li>
+        <li data-pin="2"><span data-i18n="live.12" class="sites__st mono"><i></i>LIVE</span><div><h3 data-i18n="live.13">Arabian Pipes Company</h3><p data-i18n="live.14">Factory expansion project</p></div><span data-i18n="live.15" class="sites__loc mono">RIYADH IND. CITY</span></li>
+        <li data-pin="3" data-img="assets/img/villas.webp"><span data-i18n="live.16" class="sites__st mono"><i></i>LIVE</span><div><h3 data-i18n="live.17">Luxurious Villas</h3><p data-i18n="live.18">Private residential development</p></div><span data-i18n="live.19" class="sites__loc mono">AL KHOBAR</span></li>
+        <li data-pin="4" data-img="assets/img/abahussain.webp"><span data-i18n="live.20" class="sites__st mono"><i></i>LIVE</span><div><h3 data-i18n="live.21">ABA Hussain</h3><p data-i18n="live.22">Mixed-use development building</p></div><span data-i18n="live.23" class="sites__loc mono">FANATEER, JUBAIL</span></li>
+      </ol>
+    </div>
+    <div class="live__map">
+      <div class="map" id="map">
+        <div class="map__outline" aria-hidden="true"></div>
+        <div class="map__radar" aria-hidden="true"></div>
+        <svg class="map__links" id="mapLinks" viewBox="0 0 800 741" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="map__hq" style="--x:68.9%;--y:31.3%" aria-hidden="true"><i></i><span data-i18n="live.24" class="mono">GCC HQ</span></div>
+        <button data-i18n-attr="aria-label=live.25.arialabel" class="map__pin" data-pin="0" style="--x:69.6%;--y:30.4%" aria-label="SNAM, Jubail"><i></i></button>
+        <button data-i18n-attr="aria-label=live.26.arialabel" class="map__pin" data-pin="1" style="--x:70.6%;--y:32.2%" aria-label="Coperion, Jubail"><i></i></button>
+        <button data-i18n-attr="aria-label=live.27.arialabel" class="map__pin" data-pin="2" style="--x:57.2%;--y:45.6%" aria-label="Arabian Pipes, Riyadh"><i></i></button>
+        <button data-i18n-attr="aria-label=live.28.arialabel" class="map__pin" data-pin="3" style="--x:73.2%;--y:36.4%" aria-label="Villas, Al Khobar"><i></i></button>
+        <button data-i18n-attr="aria-label=live.29.arialabel" class="map__pin" data-pin="4" style="--x:68.2%;--y:29.6%" aria-label="ABA Hussain, Fanateer"><i></i></button>
+        <span data-i18n="live.30" class="map__coord mono" aria-hidden="true">KINGDOM OF SAUDI ARABIA · 5 ACTIVE SITES</span>
+      </div>
+    </div>
+  </div>
+  <div class="live__preview" id="sitePreview" aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- ═══════════ 08 · HSE & QUALITY ═══════════ -->
+<section data-i18n-attr="data-chapter=hse.1.chapter" class="hse light" id="hse" data-chapter="HSE & Quality">
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--a"><div class="tape__track mono"></div></div>
+    <div class="tape tape--b"><div class="tape__track mono"></div></div>
+  </div>
+  <div class="wrap">
+    <header class="hse__head">
+      <div>
+        <p data-i18n="hse.2" class="eyebrow mono"><span class="idx">(08)</span>HSE &amp; QUALITY</p>
+        <h2 data-i18n="hse.3" class="title">Safety 1<sup>st</sup>,<br>every day.</h2>
+      </div>
+      <p data-i18n="hse.4" class="lead">Health, safety, environment and quality are the foundation of every project we undertake. Our commitment goes beyond compliance — a culture where safe work, continuous improvement and quality craftsmanship drive every stage of execution.</p>
+    </header>
+
+    <div class="mosaic" id="mosaic">
+      <figure class="m1"><img data-i18n-attr="alt=hse.5.alt" src="assets/img/hse-toolbox.webp" alt="Toolbox meeting at site" loading="lazy"><figcaption data-i18n="hse.6" class="mono">TOOLBOX MEETING AT SITE</figcaption></figure>
+      <figure class="m2"><img data-i18n-attr="alt=hse.7.alt" src="assets/img/hse-training.webp" alt="HSE training" loading="lazy"><figcaption data-i18n="hse.8" class="mono">HSE TRAINING</figcaption></figure>
+      <figure class="m3"><img data-i18n-attr="alt=hse.9.alt" src="assets/img/hse-induction.webp" alt="Induction training" loading="lazy"><figcaption data-i18n="hse.10" class="mono">INDUCTION TRAINING</figcaption></figure>
+      <figure class="m4"><img data-i18n-attr="alt=hse.11.alt" src="assets/img/hse-fire.webp" alt="Fire and safety training" loading="lazy"><figcaption data-i18n="hse.12" class="mono">FIRE &amp; SAFETY TRAINING</figcaption></figure>
+      <figure class="m5"><img data-i18n-attr="alt=hse.13.alt" src="assets/img/hse-inspection.webp" alt="Equipment inspection" loading="lazy"><figcaption data-i18n="hse.14" class="mono">EQUIPMENT INSPECTIONS</figcaption></figure>
+      <figure class="m6"><img data-i18n-attr="alt=hse.15.alt" src="assets/img/hse-electrical.webp" alt="Electrical safety training" loading="lazy"><figcaption data-i18n="hse.16" class="mono">ELECTRICAL SAFETY</figcaption></figure>
+    </div>
+
+    <div class="hse__grid">
+      <div class="commit">
+        <p data-i18n="hse.17" class="vm__k mono"><span class="sq"></span>OUR HSE COMMITMENT</p>
+        <ul>
+          <li data-i18n="hse.18">Proactive safety culture across all projects</li>
+          <li data-i18n="hse.19">Comprehensive HSE training and toolbox talks</li>
+          <li data-i18n="hse.20">Continuous risk assessment and hazard identification</li>
+          <li data-i18n="hse.21">Strict compliance with client and regulatory HSE requirements</li>
+          <li data-i18n="hse.22">Environmental protection through responsible construction practices</li>
+        </ul>
+      </div>
+      <div class="sheet" id="qaSheet">
+        <div class="sheet__head mono"><span data-i18n="hse.23">QA / QC INSPECTION CHECKLIST</span><span data-i18n="hse.24">GCC · JUBAIL</span></div>
+        <ul class="sheet__rows">
+          <li data-i18n="hse.25"><span class="box"></span>Robust quality management system</li>
+          <li data-i18n="hse.26"><span class="box"></span>Strict inspection &amp; testing procedures</li>
+          <li data-i18n="hse.27"><span class="box"></span>Compliance with specifications &amp; international standards</li>
+          <li data-i18n="hse.28"><span class="box"></span>Continuous monitoring &amp; process improvement</li>
+          <li data-i18n="hse.29"><span class="box"></span>Right the first time</li>
+        </ul>
+        <div class="sheet__sign mono"><span data-i18n="hse.30">INSPECTED BY: QA/QC</span><span data-i18n="hse.31">RESULT:</span></div>
+        <div class="stamp" id="stamp" aria-hidden="true"><span data-i18n="hse.32">APPROVED</span><small data-i18n="hse.33" class="mono">GCC · QUALITY ASSURED</small></div>
+      </div>
+    </div>
+
+    <div class="iso" id="iso">
+      <button data-i18n-attr="aria-label=hse.34.arialabel" class="seal" data-cert="assets/img/iso-9001.webp" aria-label="View ISO 9001:2015 certificate">
+        <span data-i18n="hse.35" class="seal__ring mono">QUALITY MANAGEMENT · QUALITY MANAGEMENT ·</span>
+        <span class="seal__core"><b data-i18n="hse.36">ISO</b><strong>9001</strong><em class="mono">2015</em></span>
+      </button>
+      <button data-i18n-attr="aria-label=hse.37.arialabel" class="seal" data-cert="assets/img/iso-14001.webp" aria-label="View ISO 14001:2015 certificate">
+        <span data-i18n="hse.38" class="seal__ring mono">ENVIRONMENTAL MANAGEMENT · ENVIRONMENTAL ·</span>
+        <span class="seal__core"><b data-i18n="hse.39">ISO</b><strong>14001</strong><em class="mono">2015</em></span>
+      </button>
+      <button data-i18n-attr="aria-label=hse.40.arialabel" class="seal" data-cert="assets/img/iso-45001.webp" aria-label="View ISO 45001:2018 certificate">
+        <span data-i18n="hse.41" class="seal__ring mono">OCCUPATIONAL HEALTH &amp; SAFETY · OH&amp;S ·</span>
+        <span class="seal__core"><b data-i18n="hse.42">ISO</b><strong>45001</strong><em class="mono">2018</em></span>
+      </button>
+      <p data-i18n="hse.43" class="iso__note mono">CERTIFIED MANAGEMENT SYSTEMS — CLICK A SEAL TO VIEW THE CERTIFICATE</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 09 · FLEET ═══════════ -->
+<section data-i18n-attr="data-chapter=fleet.1.chapter" class="fleet dark" id="fleet" data-chapter="Fleet">
+  <div class="wrap fleet__head">
+    <div>
+      <p data-i18n="fleet.2" class="eyebrow mono"><span class="idx">(09)</span>PLANT &amp; EQUIPMENT</p>
+      <h2 data-i18n="fleet.3" class="title"><span class="odo" data-to="60">60</span>+ units.<br>Many sites at once.</h2>
+    </div>
+    <p data-i18n="fleet.4" class="lead">A modern, well-maintained fleet of plant, equipment and support vehicles — so we can run multiple projects simultaneously while keeping every site safe, productive and reliable.</p>
+  </div>
+  <div class="convoy" id="convoy">
+    <div class="convoy__track" id="convoyTrack">
+      <figure><img data-i18n-attr="alt=fleet.5.alt" src="assets/img/fleet-excavators.webp" alt="Excavators" loading="lazy"><figcaption data-i18n="fleet.6" class="mono">EXCAVATORS</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.7.alt" src="assets/img/qa-crane.webp" alt="Mobile crane" loading="lazy"><figcaption data-i18n="fleet.8" class="mono">MOBILE CRANES</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.9.alt" src="assets/img/fleet-loader.webp" alt="Wheel loader" loading="lazy"><figcaption data-i18n="fleet.10" class="mono">WHEEL LOADERS</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.11.alt" src="assets/img/fleet-excavator.webp" alt="Excavator loading a truck" loading="lazy"><figcaption data-i18n="fleet.12" class="mono">EARTHMOVING</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.13.alt" src="assets/img/fleet-forklift.webp" alt="Forklifts" loading="lazy"><figcaption data-i18n="fleet.14" class="mono">MATERIAL HANDLING</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.15.alt" src="assets/img/fleet-backhoe.webp" alt="Backhoe loader" loading="lazy"><figcaption data-i18n="fleet.16" class="mono">BACKHOE LOADERS</figcaption></figure>
+      <figure><img data-i18n-attr="alt=fleet.17.alt" src="assets/img/qa-crane-2.webp" alt="Crane pre-use inspection" loading="lazy"><figcaption data-i18n="fleet.18" class="mono">PRE-USE INSPECTIONS</figcaption></figure>
+    </div>
+    <div class="convoy__road" aria-hidden="true"></div>
+  </div>
+  <div class="ticker mono" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+</section>
+
+<!-- ═══════════ 10 · CLIENTS · the wall ═══════════ -->
+<section data-i18n-attr="data-chapter=clients.1.chapter" class="clients light" id="clients" data-chapter="Clients">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p data-i18n="clients.2" class="eyebrow mono"><span class="idx">(10)</span>CLIENTS &amp; APPROVALS</p>
+        <h2 data-i18n="clients.3" class="title">Trusted by the Kingdom’s<br>industrial leaders.</h2>
+      </div>
+      <div class="vendor">
+        <p data-i18n="clients.4" class="mono">APPROVED VENDOR FOR</p>
+        <div class="vendor__logos">
+          <img data-i18n-attr="alt=clients.5.alt" src="assets/img/clients/aramco.png" alt="Saudi Aramco" loading="lazy">
+          <img data-i18n-attr="alt=clients.6.alt" src="assets/img/clients/sabic.png" alt="SABIC" loading="lazy">
+          <img data-i18n-attr="alt=clients.7.alt" src="assets/img/clients/tasnee.png" alt="TASNEE" loading="lazy">
+        </div>
+      </div>
+    </header>
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+
+<!-- ═══════════ 11 · CONTACT ═══════════ -->
+<section data-i18n-attr="data-chapter=contact.1.chapter" class="cta dark" id="contact" data-chapter="Contact">
+  <div class="cta__bg" id="ctaBg" aria-hidden="true">
+    <img class="cta__real" src="assets/img/office.webp" alt="" loading="lazy">
+    <img class="cta__bp" src="assets/img/office-blueprint.webp" alt="" loading="lazy">
+  </div>
+  <div class="wrap cta__inner">
+    <p data-i18n="contact.2" class="eyebrow mono"><span class="idx">(11)</span>START A PROJECT</p>
+    <h2 data-i18n="contact.3" class="cta__title" id="ctaTitle">Let’s build<br><em>what’s next.</em></h2>
+    <div class="cta__row">
+      <a class="cta__btn magnetic" href="mailto:info@gce.com.sa?subject=Project%20enquiry">
+        <span data-i18n="contact.4" class="cta__btn-k mono">EMAIL US</span><span data-i18n="contact.5" class="cta__btn-v">info@gce.com.sa</span><i>→</i>
+      </a>
+      <div class="cta__cards">
+        <div class="ccard"><p data-i18n="contact.6" class="mono">CALL</p><a href="tel:+966133440496">+966 13 344 0496</a><a href="tel:+966133440480">+966 13 344 0480</a></div>
+        <div class="ccard"><p data-i18n="contact.7" class="mono">VISIT</p><span data-i18n="contact.8">2nd Floor, NABA Commercial Center, Al-Fanateer District, Jubail Industrial City 31961 · PO Box 11765</span></div>
+        <div class="ccard"><p data-i18n="contact.9" class="mono">HOURS</p><span data-i18n="contact.10">Saturday – Thursday<br>08:00 – 17:30 · Friday closed</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr" id="ftr">
+  <div class="wrap ftr__top">
+    <img data-i18n-attr="alt=ftr.1.alt" class="ftr__logo" src="assets/img/logo-dark.png" alt="GCC — Gulf Construction Co." loading="lazy">
+    <nav data-i18n-attr="aria-label=ftr.2.arialabel" class="ftr__nav mono" aria-label="Footer">
+      <a data-i18n="ftr.3" href="#services">Services</a><a data-i18n="ftr.4" href="#about">About</a><a data-i18n="ftr.5" href="#projects">Projects</a><a data-i18n="ftr.6" href="#journey">Journey</a><a data-i18n="ftr.7" href="#hse">HSE</a><a data-i18n="ftr.8" href="#clients">Clients</a><a data-i18n="ftr.9" href="#contact">Contact</a>
+    </nav>
+    <div class="ftr__social mono">
+      <a data-i18n="ftr.10" href="https://www.linkedin.com/company/gulfconstruction-co/" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-i18n="ftr.11" href="https://www.instagram.com/gulf.construction.co/" target="_blank" rel="noopener">Instagram</a>
+      <a data-i18n="ftr.12" href="https://x.com/GulfConCompany" target="_blank" rel="noopener">X</a>
+      <a data-i18n="ftr.13" href="https://www.facebook.com/GCCJubail" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="ftr__mark" aria-hidden="true"><span data-i18n="ftr.14">GCC</span></div>
+  <div class="wrap ftr__bottom mono">
+    <span data-i18n="ftr.15">© 2026 Gulf Construction Co. All rights reserved.</span>
+    <span class="ar" lang="ar" dir="rtl">شركة الإنشاء الخليجي للمقاولات</span>
+    <a data-i18n="ftr.16" href="#top" class="ftr__up">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog data-i18n-attr="aria-label=lightbox.1.arialabel" class="lightbox" id="lightbox" aria-label="Certificate">
+  <button data-i18n-attr="aria-label=lightbox.2.arialabel" class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+  <img data-i18n-attr="alt=lightbox.3.alt" alt="ISO certificate" id="lightboxImg">
+</dialog>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/SplitText.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/bim.js"></script>
+<script src="assets/js/hero-complex.js"></script>
+<script src="assets/js/hero-tower.js"></script>
+<script src="assets/js/hero-reel.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
